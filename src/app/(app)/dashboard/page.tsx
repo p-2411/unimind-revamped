@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { QuestionCard } from "../dashboard/_components/QuestionCard";
 import UpcomingTasksCard from "../dashboard/_components/Upcoming";
 import  {TopicCard}  from "../dashboard/_components/TopicCard";
-import { LatestPost } from "~/app/components/post";
+import { LatestPost } from "./_components/LatestPost";
 import { auth } from "~/server/auth";
 import { api, HydrateClient } from "~/trpc/server";
 

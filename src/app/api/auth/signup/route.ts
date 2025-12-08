@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { db } from "~/server/db";
 import * as bcrypt from "bcrypt";
 import { randomBytes } from "crypto";
-import { sendVerificationEmail } from "~/lib/send-email";
+import { sendVerificationEmail } from "~/lib/email";
 
 export async function POST(request: Request) {
     try {

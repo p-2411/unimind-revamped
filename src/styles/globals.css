@@ -1,1 +1,326 @@
 @import "tailwindcss";
+
+/* ========================= */
+/* UNI MIND LANDING PAGE     */
+/* ========================= */
+
+/* ========================= */
+/* GLOBAL RESET & BASE       */
+/* ========================= */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f5f5f58b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ========================= */
+/* LAYOUT UTILITIES          */
+/* ========================= */
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+/* Generic card style – used in multiple sections */
+.card {
+  background: black;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+/* Shared section intro text */
+.section-intro {
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* ========================= */
+/* NAVBAR / HEADER           */
+/* ========================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+
+  background: white;
+  border-bottom: 1px solid #eee;
+
+  z-index: 100;
+  margin: 0;
+  padding: 0;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem; /* left/right padding so stuff isn't glued to the edge */
+}
+
+/* Logo area */
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+/* Little circular mark with letter U – optional */
+.logo-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+.logo-text {
+  font-size: 1.05rem;
+}
+
+/* Right side nav links */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  color: #444;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Sign up button in the nav */
+.nav-cta {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.9rem;
+  border-radius: 999px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* HERO SECTION              */
+/* ========================= */
+
+.hero {
+  padding: 4rem 0;
+  background: #fafafa; /* temporary placeholder */
+}
+
+.hero-inner {
+  display: flex;          /* make it a flex row */
+  align-items: center;    /* vertically centre left + right */
+  gap: 3rem;              /* space between the two columns */
+}
+
+.hero-left,
+.hero-right {
+  flex: 1;                /* each takes ~50% width */
+}
+
+.hero-left h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2.75rem;
+}
+
+.hero-left h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  color: #444;
+}
+
+.hero-sub {
+  margin: 0 0 1.5rem 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.hero-cta {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background: black;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.hero-desc {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.hero-illustration {
+  background: #e0e0e0;
+  height: 250px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ========================= */
+/* HOW IT WORKS              */
+/* ========================= */
+
+.how-it-works h2 {
+  margin-bottom: 0.5rem;
+}
+
+/* 3 cards in a row on desktop */
+.how-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+/* Tidy up the card content */
+.how-step h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+}
+
+.how-step p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Stack on smaller screens */
+@media (max-width: 900px) {
+  .how-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================= */
+/* WHY STUDENTS USE IT       */
+/* ========================= */
+
+.why-students h2 {
+  margin-bottom: 0.5rem;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)); /* 2 columns */
+  gap: 1.5rem 2rem; /* row gap, column gap */
+}
+
+.why-item {
+  padding: 0.75rem 0;
+  border-top: 1px solid #e0e0e0;
+}
+
+.why-number {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 0.25rem;
+}
+
+.why-item h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+}
+
+.why-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Stack on small screens */
+@media (max-width: 700px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================= */
+/* TESTIMONIALS              */
+/* ========================= */
+
+.testimonials h2 {
+  margin-bottom: 1rem;
+}
+
+/* Horizontal row that can scroll */
+.testimonials-row {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  scroll-behavior: smooth;
+}
+
+/* Each testimonial card */
+.testimonial-card {
+  min-width: 260px;
+  max-width: 320px;
+  flex: 0 0 auto; /* don’t shrink; keep width */
+}
+
+/* Quote text */
+.testimonial-quote {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 1rem 0;
+}
+
+/* Name + course + rating row */
+.testimonial-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.testimonial-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.testimonial-course {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.testimonial-rating {
+  font-size: 0.85rem;
+  font-weight: 500;
+}

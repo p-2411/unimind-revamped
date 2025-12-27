@@ -43,7 +43,9 @@ export default function LoginPage() {
         setIsLoading(true);
         try {
             await signIn("google", { callbackUrl: "/dashboard" });
+            console.log("got here");
         } catch (error) {
+            console.log("got here");
             setError("Failed to sign in with Google");
             setIsLoading(false);
         }
